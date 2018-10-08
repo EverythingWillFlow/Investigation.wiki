@@ -57,9 +57,13 @@ Linux机器输入crontab –e:
 ![image](https://github.com/EverythingWillFlow/Investigation/blob/master/17.png)
 
 **【特别注意】**
+
 **1.	请务必设置每次请求Sleep时间至少大于10s，太频繁的请求容易引起注意，导致被封号。**
+
 **2.	Token有过期时间，亲测几天不会过期，过期后可重新抓包设置；**
+
 **3.	不要向这个接口发送压力，不要利用此接口攻击服务器. Don’t be evil ! **
+
 如有兴趣，欢迎加群
 
 ![image](https://github.com/EverythingWillFlow/Investigation/blob/master/18.png)
